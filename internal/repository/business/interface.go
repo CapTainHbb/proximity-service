@@ -13,5 +13,5 @@ type Repository interface {
 	GetByID(ctx context.Context, id uint) (domain.Business, error)
 	Update(ctx context.Context, business domain.Business) (domain.Business, error)
 	Delete(ctx context.Context, id uint) error
-	List(ctx context.Context) ([]domain.Business, error)
+	FindNearby(ctx context.Context, lat, lng, radiusMeters float64, limit, offset int) ([]domain.BusinessWithDistance, int64, error)
 }

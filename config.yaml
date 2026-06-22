@@ -1,0 +1,13 @@
+server_port: 8088
+jwt_secret: "your_jwt_secret_key"
+
+cors:
+  allow_all_origins: true
+
+db:
+  host: localhost
+  port: 5432
+  user: proximity
+  password: proximity
+  dbname: proximity
+

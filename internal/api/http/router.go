@@ -5,11 +5,9 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
-
-
 func NewRouter(cfg *domain.Config) *gin.Engine {
 	r := gin.Default()
-	
+
 	if cfg.CORS.AllowAllOrigins {
 		r.Use(func(c *gin.Context) {
 			c.Header("Access-Control-Allow-Origin", "*")
@@ -41,7 +39,5 @@ func NewRouter(cfg *domain.Config) *gin.Engine {
 			c.Next()
 		})
 	}
-
-
 	return r
 }
